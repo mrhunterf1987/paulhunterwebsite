@@ -1,14 +1,15 @@
 TO DO LIST - FEATURES TO IMPLEMENT
 
 
-1. Horizontal Navigation Bar
+
 2. Create a logo
-3. Save Logo as a Favicon
-4. Add a Padlock in top right
-5. Add some nice splash of colour
-6. Make the website responsive
-7. Create a contact form
-8. Create a clean modern design
-9. Add a Login page only for me
-10. Add a back end system to allow me to Login
-11. Add a Private page to upload files
+3. Add some paragraph content to site
+4. Save Logo as a Favicon
+7. Add some nice splash of colour to site
+8. Make the website responsive
+9. Create a contact form
+10. Create a clean modern design
+11. Add a Login page only for me
+12. Add a back end system to allow me to Login
+13. Make the Login Page a Private page to upload files
+14. Make sure my website will be HTTPS
