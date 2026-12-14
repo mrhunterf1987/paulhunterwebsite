@@ -6,10 +6,56 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url("../darkwallpaper.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 main {
   flex: 1;
+  padding-top: 3rem;
+}
+
+main p {
+  font-weight: normal;
+  font-size: 1.3rem;
+  color: white;
+}
+
+.loginHeading {
+  font-weight: normal;
+  color: white;
+  text-align: center;
+  font-size: 1.3rem;
+  font-color: white;
+  font-family: Arial;
+  margin-top: 0.5rem;
+  line-height: 1.6;
+}
+
+.contactHeading {
+  font-weight: normal;
+  color: white;
+  text-align: center;
+  font-size: 1.3rem;
+  font-color: white;
+  font-family: Arial;
+  margin-top: 0.5rem;
+  line-height: 1.6;
+}
+
+.aboutHeading {
+  font-weight: normal;
+  color: white;
+  text-align: center;
+  font-size: 1.3rem;
+  font-color: white;
+  font-family: Arial;
+  margin-top: 0.5rem;
+  line-height: 1.6;
 }
 
 * {
@@ -22,16 +68,24 @@ main {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   align-items: center;
+  background-color: rgba(0, 0, 0, 0.50);
+  padding: 0.7rem;
+}
+
+.login-nav-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
   background-color: #000000;
   padding: 0.7rem;
 }
 
 .logo {
   color: #fff;
-  font-size: 6rem;
+  font-size: clamp(1rem, 3vw, 3rem);
   font-weight: bold;
   text-decoration: none;
-  font-family:"Arial";
+  font-family: Arial;
   justify-self: start;
   margin-right: auto;
   padding-left: 1rem;
@@ -50,8 +104,8 @@ main {
 }
 
 .padlock img {
-  width: 50px;
-  height: 50px;
+  width: 40px;
+  height: 40px;
   display: block;
   margin: 1rem;
 }
@@ -59,8 +113,8 @@ main {
 .nav-links a {
   color: #fff;
   text-decoration: none;          /* Removes underlines */
-  font-size: 2rem;
-  font-family:"Arial";
+  font-size: clamp(2rem, 2vw, 4rem);
+  font-family: Arial;
   transition: color 0.3s ease;
 }
 
@@ -71,8 +125,15 @@ main {
 .watch-space {
   text-align: center;
   color: #50C878;
-  font-size: 5rem;
-  font-family:"Arial"
+  font-size: 4rem;
+  font-family: Arial;
+}
+
+.login-watch {
+  text-align: center;
+  color: #FFFFFF;
+  font-size: 4rem;
+  font-family: Arial;
 }
 
 h1 {
@@ -80,10 +141,13 @@ h1 {
   font-size: 4rem;
 }
 
-p {
+.indexParagraph {
   text-align: center;
-  font-size: 1.5rem;
-  font-family:"Arial"
+  font-size: 1.3rem;
+  font-color: white;
+  font-family: Arial;
+  margin-top: 0.5rem;
+  line-height: 1.6;
 }
 
 h2 {
@@ -91,10 +155,104 @@ h2 {
   font-size: 3rem;
 }
 
+.login-page {
+  background-image: url("../loginBackground.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.div-login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.loginButton {
+  background-color: #000000;
+  color: #FFFFFF;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 2rem;
+  transition: background-color 0.3s ease;
+
+  .loginInput {
+    background-color: #000000;
+    color: #FFFFFF;
+    border: 3px solid #FFFFFF;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    width: 200px;
+  }
+
+  .loginInputpw {
+    background-color: #000000;
+    color: #FFFFFF;
+    border: 3px solid #FFFFFF;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    width: 200px;
+  }
+
 footer {
   text-align: center;
   padding: 0.1rem;
   background-color: #000000;
   color: #fff;
-  font-family:"Arial"
+  font-family: Arial;
+}
+
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+  .nav-bar {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    justify-items: center;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+    padding-left: 0;
+  }
+
+  .nav-links {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 1rem;
+  }
+
+  .padlock {
+    justify-self: center;
+  }
+
+  .padlock img {
+    width: 35px;
+    height: 35px;
+    margin: 0.5rem;
+  }
+
+  .watch-space {
+    font-size: 2.5rem;
+  }
+
+  .login-watch {
+    font-size: 2.5rem;
+  }
+
+  main {
+    padding: 1rem;
+  }
 }

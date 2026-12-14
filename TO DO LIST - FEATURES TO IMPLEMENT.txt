@@ -2,10 +2,7 @@ TO DO LIST - FEATURES TO IMPLEMENT
 
 
 
-2. Create a logo
 3. Add some paragraph content to site
-4. Save Logo as a Favicon
-7. Add some nice splash of colour to site
 8. Make the website responsive
 9. Create a contact form
 10. Create a clean modern design
