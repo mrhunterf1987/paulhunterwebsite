@@ -1,3 +1,12 @@
+
+/* GENERAL PAGE SETTINGS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 html, body {
   height: 100%;
 }
@@ -6,8 +15,11 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
     url("../darkwallpaper.jpg");
+
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -19,91 +31,100 @@ main {
   padding-top: 3rem;
 }
 
-main p {
-  font-weight: normal;
-  font-size: 1.3rem;
-  color: white;
+.blinking-cursor {
+  animation: blink 4s ease-in-out infinite;
 }
 
-.loginHeading {
-  font-weight: normal;
-  color: white;
-  text-align: center;
-  font-size: 1.3rem;
-  font-color: white;
-  font-family: Arial;
-  margin-top: 0.5rem;
-  line-height: 1.6;
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
 }
 
-.contactHeading {
-  font-weight: normal;
-  color: white;
-  text-align: center;
-  font-size: 1.3rem;
-  font-color: white;
-  font-family: Arial;
-  margin-top: 0.5rem;
-  line-height: 1.6;
+/* NAVIGATION BAR */
+
+.nav-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.75);
+  padding: 0.4rem;
 }
 
-.aboutHeading {
-  font-weight: normal;
-  color: white;
-  text-align: center;
-  font-size: 1.3rem;
-  font-color: white;
-  font-family: Arial;
-  margin-top: 0.5rem;
-  line-height: 1.6;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-/* Bootstrap navigation customisation */
-
-.ph-navbar {
-  background-color: rgba(0, 0, 0, 0.65);
-}
-
-.ph-brand {
-  font-size: clamp(1.5rem, 3vw, 3rem);
+.logo {
+  color: #fff;
+  font-size: 2.5rem;
   font-weight: bold;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  justify-self: start;
+  padding-left: 1rem;
 }
 
-.ph-navbar .nav-link {
-  color: white;
-  font-size: 1.2rem;
-  padding: 0.8rem 1rem;
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 3rem;
+  justify-self: center;
+  white-space: nowrap;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-family: Arial, sans-serif;
   transition: color 0.3s ease;
 }
 
-.ph-navbar .nav-link:hover {
-  color: #50C878;
+.padlock img {
+  width: 40px;
+  height: 40px;
+  display: block;
+  margin: 0.5rem;
 }
 
-.ph-lock img {
-  width: 35px;
-  height: 35px;
+.nav-links a:hover {
+  color: rgb(0, 102, 255)
+}
+
+.padlock {
+  justify-self: end;
+}
+
+.padlock img {
+  width: 50px;
+  height: 50px;
   display: block;
+  margin: 1rem;
+}
+
+
+/* HEADINGS */
+
+.welcome {
+  text-align: center;
+  color: #FFFFFF;
+  font-size: 2.5rem;
+  font-family: Arial, sans-serif;
 }
 
 .watch-space {
   text-align: center;
-  color: #50C878;
+  color: #FFFFFF;
   font-size: 4rem;
-  font-family: Arial;
+  font-family: Arial, sans-serif;
 }
 
 .login-watch {
   text-align: center;
   color: #FFFFFF;
   font-size: 4rem;
-  font-family: Arial;
+  font-family: Arial, sans-serif;
 }
 
 h1 {
@@ -111,19 +132,51 @@ h1 {
   font-size: 4rem;
 }
 
-.indexParagraph {
-  text-align: center;
-  font-size: 1.3rem;
-  font-color: white;
-  font-family: Arial;
-  margin-top: 0.5rem;
-  line-height: 1.6;
-}
-
 h2 {
   text-align: center;
   font-size: 3rem;
 }
+
+
+/* PARAGRAPHS */
+
+main p {
+  font-weight: normal;
+  font-size: 1.3rem;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.indexParagraph {
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+.loginHeading {
+font-weight: bold;
+  color: white;
+  text-align: center;
+  font-size: 3rem;
+  font-family: Arial, sans-serif;
+  margin-top: 0.5rem;
+  line-height: 1.6;
+}
+
+
+.contactHeading,
+.aboutHeading {
+  font-weight: normal;
+  color: white;
+  text-align: center;
+  font-size: 1.3rem;
+  font-family: Arial, sans-serif;
+  margin-top: 0.5rem;
+  line-height: 1.6;
+}
+
+
+/* LOGIN PAGE */
 
 .login-page {
   background-image: url("../loginBackground.png");
@@ -140,6 +193,10 @@ h2 {
   margin-top: 2rem;
 }
 
+.userBox {
+  border: #FFFFFF;
+}
+
 .loginButton {
   background-color: #000000;
   color: #FFFFFF;
@@ -148,17 +205,9 @@ h2 {
   cursor: pointer;
   margin-top: 2rem;
   transition: background-color 0.3s ease;
+}
 
-  .loginInput {
-    background-color: #000000;
-    color: #FFFFFF;
-    border: 3px solid #FFFFFF;
-    padding: 0.5rem 1rem;
-    font-size: 1rem;
-    margin-bottom: 1rem;
-    width: 200px;
-  }
-
+.loginInput,
 .loginInputpw {
   background-color: #000000;
   color: #FFFFFF;
@@ -169,6 +218,9 @@ h2 {
   width: 200px;
 }
 
+
+/* FOOTER */
+
 footer {
   background-color: rgba(0, 0, 0, 0.75);
   color: white;
@@ -177,29 +229,47 @@ footer {
 }
 
 
+/* MOBILE NAVIGATION */
 
-/* Mobile Responsive Design */
+@media (max-width: 600px) {
 
-@media (max-width: 991.98px) {
-
-  .ph-navbar .navbar-nav {
-    align-items: flex-start;
-    padding-top: 0.5rem;
+  .nav-bar {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    justify-items: center;
   }
 
-  .ph-navbar .nav-link {
-    padding: 0.5rem 0;
+  .logo {
+    font-size: 1.5rem;
+    padding-left: 0;
   }
 
-  .ph-lock img {
-    width: 28px;
-    height: 28px;
+  .nav-links {
+    gap: 0.6rem;
+    flex-wrap: nowrap;
+    justify-content: center;
   }
 
-  @media (max-width: 600px) {
-    .watch-space {
-      font-size: 2.5rem;
-    }
+  .nav-links a {
+    font-size: 1rem;
   }
 
+  .padlock {
+    justify-self: center;
+  }
+
+  .padlock img {
+    width: 35px;
+    height: 35px;
+    margin: 0.5rem;
+  }
+
+  .watch-space,
+  .login-watch {
+    font-size: 2.5rem;
+  }
+
+  main {
+    padding: 1rem;
+  }
 }
